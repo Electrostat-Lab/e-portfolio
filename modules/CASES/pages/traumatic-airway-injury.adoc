@@ -14,6 +14,60 @@ Advanced Trauma Life Support (ATLS) - Rapid Sequence Intubation (RSI) - Surgical
 == Clinical Presentation:
 A 35-year-old male patient was brought by the ambulance service to the ED trauma bay with light coma and disturbed conscious level; they reported that they were called by bystanders in the street as a result of a motor vehicle accident without knowing the exact mechanism, but probably a motorcycle collision.
 
+Initial GCS was recorded of **GCS 8/15 (E1-V2-M5)**, and it revealed severe traumatic brain injury probably primarily as a result of high-acceleration-deceleration injury and secondary to hemorrhagic shock.
+
+The patient has a profound **bilateral brisk hyperreflexia** with positive plantar extensor reflex, together with a **Roving eye sign** and absent vestibulo-ocular reflexes; likely primary and/or secondary brain insult has occurred by the time has arrived.
+
+[NOTE]
+====
+[#fig-60-1]
+.Sample stratification scheme for head injury severity.footnote:[Source citation 3 from the original figure.]
+[cols="1,4", frame=all, grid=all]
+|===
+.^h| Minimal
+a|
+* GCS = 15
+* No loss of consciousness (LOC)
+* No amnesia
+
+.^h| Mild
+a|
+GCS = 14
+
+*OR*
+
+GCS = 15 plus EITHER
+
+* Brief LOC (< 5 mins)
+* *OR* Impaired alertness or memory
+
+.^h| Moderate
+a|
+GCS = 9–13
+
+*OR*
+
+LOC ≥ 5 mins
+
+*OR*
+
+Focal neurologic deficit
+
+.^h| Severe
+a|
+GCS = 3–8
+
+[none]
+* Critical{empty}footnote:crit[“Critical” designation is used by some to indicate the most severe injuries (GCS = 3–4).]: GCS = 3–4
+|===
+
+[.subtitle]
+* Abbreviations: LOC = loss of consciousness; GCS = Glasgow Coma Scale score.
+* Concussion spans the *Minimal* and *Mild* categories, with the bulk of cases at the Minimal/Mild boundary (shown in the original figure as a bell curve over those two columns).
+
+====
+
+
 The ATLS protocol (xABCDE) was applied by first identifying the areas of trauma with exsanguination and a trial for control of bleeding; then pelvic and spine stabilization using a _Rigid Cervical Collar_, a _Dorsolumbar Belt_, and a _Pelvic Binder_, however, it appears that the upper airway is completely lacerated with a probable partial collapse with a mandibular fracture, and severe exsanguination in the lower airway and subsequently the lungs requiring prompt assessment.
 
 === The following was applied in sequence:
@@ -43,7 +97,7 @@ In this paper; a trial of redirection of the RSI/Surgical Airway protocol for th
 . Premedication with protection medications against GA (e.g., Atropine or Micros of Epinephrine), and the use of airway adjuncts (e.g., Oropharyngeal Airways).
 . Preoxygenation with 100% oxygen for 2-3 minutes or less.
 . Administration of the induction agent (e.g., Propofol or Midazolam; best is Etomidate with the least hemodynamic adverse effects) titrated to the effect of the acutely debilitated patients (ASA Class III/IV).  
-. Ensure a protocol of acute reversal of GA is present; commonly, Parasympatholytics/Cholinolytics/Vagal tone depressors (e.g., Atropine) may be administered; in addition to vasopressors and inotropes with different range of hemodynamic profiles (e.g., Norepinephrine, Ephidrine, Phenylephrine, Dopamine, Dobutamine, and Epinephrine).
+. Ensure a protocol of acute reversal of GA is present; commonly, Parasympatholytics/Cholinolytics/Vagal tone depressors (e.g., Atropine) may be administered; in addition to vasopressors and inotropes with different range of hemodynamic profiles (e.g., Norepinephrine, Ephedrine, Phenylephrine, Dopamine, Dobutamine, and Epinephrine).
 . Adequate monitoring of the hemodynamic profile, neurological status and protective laryngeal reflexes, and the respiratory profile to reach the required level of sedation with the least adverse effects.
 . Addition of the non-depolarizing Neuromuscular Blockers (NDNMB) per required for facilitated intubation by reduing the laryngeal tone, relaxing the laryngeothyroid muscles, and reducing the workload for respirations; thus mitgating the high oxygen demand especially in debilitated patients.
 . Repeated triple airway technique, and S.A.L.A.D technique to ensure decontamination of the airway.
@@ -105,25 +159,275 @@ ARDS, acute respiratory distress syndrome; ASA, American Society of Anesthesiolo
 
 ====
 
-[TIP]
+== Modified RSI and Airway Rescue for acute traumatic airway injury and Emergency Surgeries of Debilitated patients (ASA Class III/IV/V):
+. *Hemodynamic and Neurological Assessment*: 
+	.. Assessment of the hemodynamic status against shock syndromes (e.g., the use of MAP; organ perfusion, and End-organ failure markers); 
+	.. Assessment of the airway patency and protective reflexs; best achieved by trying to use the suction tip and the OPA without anaesthesia/anxiolytics/NDNMB.
+	.. Absent gagging on passing an Oropharyngeal Airway (OPA); Stroke Syndromes involving the Internal Capsule (IC), the External Capusle (EC), brainstem and/or the motor areas probably indicates the need for airway protection even though the concious level might be intact.
+	.. Severe traumatic airway injury with exsanguinating hemorrhage is also a strong indication for a definitive airway strategy.
+. *Airway Obstruction Management using (Suction-assisted Laryngeoscopic Airway Decontamination) S.A.L.A.D technique*:
+	.. Rigid suction device utilized initially as a tongue depressor in preparation for laryngeoscopy.
+	.. Using the triple airway technique, and the Semi-Fowler position when feasible, and the laryngeoscopy to open the airway.
+	.. Inserting the laryngeoscopic blade (the curved Macintosh) under the tongue root inside the vallecular pocket elevating upward from the right to the middle left of the tongue, while suctioning using the right hand.
+	.. After initially visualizing the vocal cords, the vistublar folds and the arytenoid cartilage; exchanging the suction tip with the left hand behind the laryngeoscopic blade is achieved for continous suction while manipulating the larynx using the laryngeoscope.
+	.. Using the BURP technique will ensure the laryngeal voice box is inline with the obtunded pharynx; facilitating the intubation.
+	.. Passing the ET in 90 deg rotated tip to the right into the vocal cords to avoid obstructing the view of the operator; then rotating it back in counter-clockwise fashion.
+	.. Inflating the balloon and attaching the ETCo2 monitor and the ventilator port.
+. *Premedication*:
+	.. Hemodynamics Optimizations: 0.9% NS or LR or D5W or D10W; or blood transfusion of RBCs units according to the patient hemodynamic staatus to avoid hemodynamic compromise and shock.
+	.. Vasopressors: Epinephrine 1mg/ml titrated on 100ml D5W; given as 10mcg/ml/min IVP PRN preferrably in a large or central line.
+	.. Inotropes: Epinephrine or Dobutamine for selective inotropic effects.
+	.. Anti-muscarinics: Atropine 1mg/ml titrated on 10ml 0.9% NS; (0.4 - 0.6)mg IVP slowly monitoring blood pressure and heart rate.
+. *Induction Agents*:
+	.. **Midazolam 5mg/ml**: In most cases of patients >= 55 years w/o premedication and presence of systemic disease; 2 ampoules of 5mg in total are required; titrated on 10ml D5W and given slowly as (0.5-1)mg q2-3mins until effect.
+	.. **Propofol 20mg/2ml**: A total of 20mg IVP q10sec until onset (max: 1-1.5mg/kg) - 2ml are drawn in a 10ml D5W syringe; producing a ratio of **Propofol:D5W = 20mg:10ml = 2mg:1ml**.
+	.. **Etomidate**
+	.. **Halogenated Hydrocarbons:** Only the Sevoflurane and Nitric Oxide (NO) may be used for induction of anesthesia, as the Isoflurane has a pungent odor that stimulates the respiratory tract leading to laryngeospasm and bronchial constriction and increase in secretions.
+. *Intubation Facilitating Agents*:
+	.. **NDNMB**: 
+		... **Atracurium 10mg/ml**: Titrated on 10ml syringe or given directly as 0.08-0.1 mg/kg (i.e., 8mg for a 80kg adult) until onset over 60 seconds; repeat until reaching the desired dose upto the therapeutic dose of normal adults (0.4-0.5 mg/kg IVP over 60 seconds); repeat maintenance dose q15-25min PRN.
+		... **Rocuronium 10mg/mL** 
+		... **Pancuronium 1mg/mL**
+. *Maintenance of Anesthesia/Sedation/NMB*.
+. *Reversal Agents*:
+	.. Indirect Cholinomimetics: 
+		... **Neostigmine:** possesses no central effects; suitable for reversal of NDNMB agents; unwanted parasympathetic adverse effects may be antagonized with Atropine.
+		... **Physostigmine:** possesses central effects; may be utilized to antagponize the central effects of Atropine, when Atropine toxicity results from utilizing it as a premedication.
+		... **Pyridostigmine:** an analog of neostigmine, but differs from it in certain clinically significant respects (eg, longer duration of action, fewer GI side effects).
+	.. Anti-muscarinics:
+		... **Atropine:** antagonizes the adverse effects of the neostigmine at the muscarinic receptors; reducing bradycardia; hypotension; bronchoconstriction and bronchial secretions.
+	.. Hemodynamic optimizers:
+		... **Norepinephrine**
+		... **Epinephrine**
+		... **Dobutamine**
+		... **Dopamine**
+		... 
+
+[IMPORTANT]
 ====
-* RSI for Elective Surgeries (ASA Class I/II):
-. * Premedication (Anti-muscarinics, hemodynamic optimizers (i.e., Fluids, Vasopressors, inotropes), and Benzodiazepines):
-. * Induction Agents:
-. * Intubation Facilitating Agents:
-. * Reversal Agents (Indirect Cholinomimetics, Anti-muscarinics, and hemodynamic optimizers):
-* RSI for Emergency Surgeries of Debilitated patients (ASA Class III/IV):
-* Modified RSI and Airway Rescue for acute traumatic airway injury (ASA Class IV/V):
+* To lessen risk of bradycardia, administer glycopyrrolate or atropine sulfate prior to neostigmine and its analogs.
+* Caution in epilepsy, bronchial asthma, bradycardia, recent coronary occlusion, vagotonia, hyperthyroidism, cardiac arrhythmias, and peptic ulcer.
+* In patients with certain cardiovascular conditions such as coronary artery disease, cardiac arrhythmias or recent acute coronary syndrome, risk of blood pressure and heart rate complications may be increased; risk of these complications may also be increased in patients with myasthenia gravis; standard antagonism with anticholinergics (eg, atropine) is generally successful to mitigate risk of cardiovascular complications.
+* Atropine and epinephrine must be available to treat a hypersensitivity reaction.
+====
+
+[NOTE]
+====
+* Titration of Epinephrine (1mg/ml) for bradycardia and hypotension could be achieved by titrating a 1mg/ml ampoule on 10ml D5W solution syringe, and then titrating a 1ml of that solution (Ratio Epi:D5W = 0.1mg:1ml) using another 10ml D5W by removing the plunger, and drawing 1ml of Epinephrine/D5W ratio (0.1mg:1ml) onto a 10ml D5W solution; the final titrate is Epinephrine 10mcg/ml suitable for bradycardia-associated hypotension, and as an antagonist to the effect of the induction agent in the reversal stage.
+
+[stem]
+++++
+\text{Epinephrine/D5W Titrate (Ratio = 1mcg:1ml)} = \frac{\frac{1mg}{10ml}}{10ml}
+++++
+
+* Titration of Propofol (20mg/2ml) for debilitated patients ASA class III/IV/V; could be achieved by titrating 2ml of Propofol on 10ml D5W of ratio 2mg/ml; IVP by increments of 4mg/min till effect.
+
+[stem]
+++++
+\begin{aligned}
+\text{Propofol/D5W Titrate (Ratio = 2mg:1ml)} = \frac{2ml * 10mg/ml}{10ml} \\
+											 = \frac{2ml * 10mg}{10ml^2} \\
+                                             = \frac{20mg}{10ml} = 2mg/ml 
+\end{aligned}
+++++
+
+* Titration of Atracurium (10mg/ml) for debilitated patients ASA class III/IV/V; could be achieved by titrating a 1ml of Atracurium (Ratio 10mg:1ml) on a 10ml D5W to the ratio of (Atracurium:D5W = 1mg:1ml); IVP 0.08-0.1mg/kg/min (i.e., a total of 8mg for an 80kg adult); repeat until reaching the therapeutic effect of the adult (0.4-0.5mg/kg IVP over 60 seconds).
 ====
 
 [WARNING]
 ====
-* All indirect cholinomimetics (e.g., AChEi) are non-selective drugs; that as well as reversing the effect of the NDNMB primarily on the NMJ nicotinic receptors, they also pose adverse effects on the muscarinic receptors increasing the effect of the parasympathetic nervous system.
-
-* Neostigmine (an AChE inhibitor) exerts a higher effect on the parasympathetic nervous system and the somatic pathways and minimal effects on the sympathetic nervous system which is slowed as a result of the ganglioinc intermediate pathways; it's also noted that in the case of weaning from ETI or reversal of NMB; the parasympathetic activation effect is an adverse effect that is unwanted in this scenario; thus, this effect could be antagonized with a minimal dosage of Atropine subsequently before neostigmine (the induction of NMB reversal) as a premedication to reduce the adverse effects of the PNS stimulation.
+* The upper respiratory tract has a vigorous reflex arc mechanism mediated primarily by the Vagus N. and the Glossopharyngel N.; the reflex arc of the URT involves afferent fibers (sensory) carried on the Vagus N. (the Internal Superior Laryngeal N.) from the voice box, epiglottis, the glottis, and the surrounding mucosa to the  <<thumbnails,Fig-2.3>>.
+* All indirect cholinomimetics (e.g., AChEi) are non-selective drugs; that as well as reversing the effect of the NDNMB primarily on the NMJ nicotinic receptors, they also possess adverse effects on the muscarinic receptors increasing the effect of the parasympathetic nervous system; some of them enter the CNS and have central effects as well as their peripheral effects (e.g., Physostigmine and Organophosphates).
+* Atropine, an anti-muscarinic agent, exerts its effect by competitively binding to the muscarinic receptors at the postganglionic neurons, and with its negligible effect on the nicotinic receptors, it triggers the balance among the the sympathetic and the parasympathetic nervous systems.
+* Atropine has a neurocardio-divergent effect; atropine has higher affinity to M1 receptors at the inhibitory presynatic neurons; blocking M1 receptors by low doses of atropine (<= 0.5mg) results in an increased expression of ACh; thus slight decrease in heart rate and mild hypotension.
+* Atropine, at higher doses (e.g., >= 0.5mg), saturates the M1 receptors, and binds to M2/M3 receptors exerting the true anti-muscarinic effect.
+* Neostigmine (an AChE inhibitor) exerts a higher effect on the parasympathetic nervous system and the somatic pathways and minimal effects on the sympathetic nervous system which is slowed as a result of the ganglioinc intermediate pathways; it's also noted that in the case of weaning from ETI or reversal of NMB; the parasympathetic activation effect is an adverse effect that is unwanted in this scenario; thus, this effect could be antagonized with a minimal dosage of Atropine just before neostigmine (the induction of NMB reversal) as a premedication to reduce the adverse effects of the PNS stimulation.
+* Neostigmine has no CNS effect, and cannot be used to antagonize the effect of toxic doses of Atropine.
+* Physostigmine does rather enter the CNS, and could be used to antagonize the central effects of the anticholingeric drugs (e.g., Atropine).
+* Neostigmine is a preferred agent over Physostigmine as it doesn't possess a CNS effect, and is also preferred over Pyridostigmine as it has a much lower duration of action that approximately concides with the duration of action of the NDNMB at the nicotonic NMJ.
+* In cases of anticholingeric toxicity, Physostigmine might be the agent of choice to both reverse the effect of the NDNMB at the nicotinic NMJ receptors and the effect of Atropine at the CNS.
+* Atracurium, a non-deploarizing neuromuscular blocker, at low therapeutic doses exerts its effect by selectively antagonizing the acetylcholine at the NMJ nicotinic receptors.
 * At higher and toxic doses of NMB; the ion channels (Na+/K+/Ca++) are also deactivated resulting in mitigated effects of the reversal agent (e.g., Neostigmine), and subsequently higher doses of the AChEi agent (or the reversal agent) may be obligated with more adverse effects of it (e.g., Parasympathetic-induced bradycardia and hypotension).
 * Very low doses of NMB with an AChEi and AChi (e.g., Neostigmine and Atropine) available at hand may be reasonable in patients with traumatic airway, but preserved conscious levels and thereby protective reflexes, however, requires airway protection due to traumatic airway injury and severe bleeding and subsequent aspiration.
+* _Halogenated Hydrocarbon anesthetics (e.g., Isoflurane and Sevoflurane)_ synergizes the effect of the NMB (both the DNMB and the NDMB) at the NMJ by exerting a stabilizing action at the NMJ increasing the overall sensitivity; which in the case of using a depolarizing agent (e.g., Succinylcholine), it augments its adverse effects increasing the susceptibility to Hyperkalemia and Malignant Hyperthermia (MH).
+* Caution should be taken in patients presented with hemorrhagic shock and severe burns as potassium depletion is likely and the threshold for malignant hyperthermia increases drastically.
+* Should the malignant hyperthermia risk increases, Dantrolene must be present to reduce the risk of developing **MH** as it blocks the release of Ca++ from the muscles sacroplasmic reticulum (SR) reducing the overall muscle contraction, heat production, and muscle tone.
 ====
+
+== Conclusion:
+Trauma Anaesthesia is quite vast concerning hemodynamic and airway support particularly in-hand with Surgery; it's very essential to recognize that Modified RSI techniques for airway rescue is quite different from routine airway techniques for elective surgery; therefore, exercising caution and the use of the baseline therapeutic or maintenance doses of the induction and facilitating agents with pre-induction optimization is essential to attain the best outcome.
+
+Furthermore, early recognition of difficult or impossible intubation and preparation of the eFONA kit is paramount especially in traumatic airway injury. Understanding the anatomy of the upper and lower airway is very essential, in addition, modified RSI and S.A.L.A.D techniques are crucial for the success of airway resuce.
+
+Pre-intubation cardiopulmonary and neurological optimization (i.e., MAP, and ICP) drugs essentially adjust the autonomic nervous system respond to control the vegetative state of the patient.
+
+[[thumbnails]]
+== Thumbnails:
+++++
+<div class="gl-grid">
+
+  <a href="_images/traumatic-airway/DL-intubation.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/DL-intubation.png" alt="Direct Laryngeoscopy" width="300">
+        <div class="subtitle">Fig-1.1 Sequential steps of RSI using DL.</div>
+  </a>
+
+  <a href="_images/traumatic-airway/common-problems.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/common-problems.png" alt="Common Problems Encountered." width="300">
+        <div class="subtitle">Fig-1.2 Common Intubation Problems.</div>
+  </a>
+
+  <a href="_images/traumatic-airway/head-positioning-for-eti.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/head-positioning-for-eti.png" alt="" width="300">
+        <div class="subtitle">Fig-1.3 Head positioning for ETI (Sniffing Position).</div>
+  </a>
+
+  <a href="_images/traumatic-airway/anatomy-upper-airway.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/anatomy-upper-airway.png" alt="Pathway" width="300">
+        <div class="subtitle">Fig-2.1 Anatomy of the upper airway.</div>
+  </a>
+
+  <a href="_images/traumatic-airway/cormack-and-lehane-laryngeal-views.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/cormack-and-lehane-laryngeal-views.png" alt="Pathway" width="300">
+        <div class="subtitle">Fig-2.2 cormack-and-lehane-laryngeal-views.</div>
+  </a>
+
+  <a href="_images/traumatic-airway/urt-reflexes.png" class="glightbox zoom-img">
+    <img src="_images/traumatic-airway/urt-reflexes.png" alt="Pathway" width="300">
+        <div class="subtitle">Fig-2.3 Upper Respiratory Reflexes (Parasympathetic and motor reflex arcs) </div>
+  </a>
+
+</div>
+++++
+
+== Checklist for Emergency Airway Management:
+
+=== The CHEST APPROACH to Airway Management
+
+[cols="1,5a", options="header", frame=ends, grid=rows]
+|===
+| Phase | Checklist
+
+| *Assess* (HAND)
+|
+[%interactive]
+* [ ] *H* istory of difficult intubation
+* [ ] *A* natomic considerations: <<rule-332,3-3-2 rule>>, Modified Mallampati Classification, other risk factors for airway distortion or obstruction
+* [ ] *N* eck mobility
+* [ ] *D* ifficult airway considered if concerns with any factor above
+
+| *Preoxygenate*
+|
+[%interactive]
+* [ ] 100% oxygen, bag-valve-mask with PEEP valve
+* [ ] *(ICU bundle)* In acute respiratory failure, preoxygenate for 3 minutes with NIPPV: FiO~2~ 100%, pressure support 5-15 cm H~2~O to obtain an expiratory tidal volume of 6-8 mL/kg, PEEP 5 cm H~2~O
+
+| *Prepare*
+|
+[%interactive]
+* [ ] *Patient:* sniffing position, headboard off, head just below the intubator's xiphoid process
+* [ ] *Medications:* free-flowing IV, premedication, induction, paralytic, vasopressor agents
+* [ ] *Right side:* suction, ETT with stylet and syringe attached
+* [ ] *Left side:* laryngoscope handle, blades, oral and nasal airways, end-tidal CO~2~ detector
+* [ ] Review team roles, primary and backup intubation plans
+* [ ] *(ICU bundle)* Two operators present
+* [ ] *(ICU bundle)* Fluid loading (isotonic saline, 500 mL) in the absence of cardiogenic pulmonary edema
+* [ ] *(ICU bundle)* Long-term sedation prepared
+
+| *Oxygen cutoffs*
+|
+[%interactive]
+* [ ] Identify signals to abort and reinitiate BVM ventilation
+
+| *Medication*
+|
+[%interactive]
+* [ ] Administer medication, if indicated
+* [ ] *(ICU bundle)* Rapid-sequence induction: etomidate (0.2-0.3 mg/kg) or ketamine (1-3 mg/kg) combined with succinylcholine (1-1.5 mg/kg)
+** Only in the absence of: allergy, hyperkalemia, severe acidosis, acute or chronic neuromuscular disease, burns for more than 48 hours, major crush injury
+* [ ] *(ICU bundle)* Sellick maneuver
+
+| *Direct laryngoscopy*
+|
+[%interactive]
+* [ ] Select blade (designed for rapid ETT placement): size 3 or 4 for most adults
+* [ ] Insert blade (see comparison below)
+* [ ] Apply caudal and anterior force, holding the handle near its base with the angle less than 45° to the patient, to avoid dental damage
+* [ ] Expose the glottic aperture
+* [ ] Use a stylet, optionally with a distal bend, to guide the ETT through the vocal cords
+
+[cols="1,2,2", options="header", grid=rows, frame=none]
+!===
+! ! Macintosh ! Miller
+
+! *Design* ! Broad, curved, with a flange to displace the tongue to the left ! Longer, straighter, slightly curved tip
+! *Approach* ! From the right side (paraglossal), advanced toward midline ! Midline
+! *Tip placement* ! Into the vallecula once the epiglottis is in view; gentle traction lifts the epiglottis ! Distal end directly lifts the tip of the epiglottis
+! *May help with* ! Excess upper airway soft tissue (broader surface gives better upward displacement) ! Narrow mouth opening or long epiglottis (longer, narrower profile)
+!===
+
+| *Confirm*
+|
+[%interactive]
+* [ ] Confirm ETT placement with two indicators (including end-tidal CO~2~)
+* [ ] *(ICU bundle)* Immediate confirmation of tube placement by capnography
+
+| *Secure*
+|
+[%interactive]
+* [ ] Hold ETT until secured
+
+| *Post-intubation*
+|
+[%interactive]
+* [ ] *(ICU bundle)* Norepinephrine if diastolic blood pressure remains <35 mm Hg
+* [ ] *(ICU bundle)* Initiate long-term sedation
+* [ ] *(ICU bundle)* Protective ventilation: tidal volume 6-8 mL/kg of ideal body weight for a plateau pressure <30 cm H~2~O
+|===
+
+[[legend]]
+=== Legend
+
+[cols="1,4", options="header", frame=ends, grid=rows]
+|===
+| Term | Meaning
+
+| *HAND* | *H*istory of difficult intubation, *A*natomic considerations, *N*eck mobility, *D*ifficult airway
+| *IV* | Intravenous
+| *PEEP* | Positive end expiratory pressure
+| *BVM* | Bag-valve-mask
+| *ETT* | Endotracheal tube
+| *NIPPV* | Noninvasive positive pressure ventilation
+| *FiO~2~* | Inspired oxygen fraction
+| *End-tidal CO~2~* | Exhaled CO~2~ measurement used to confirm tube placement
+|===
+
+[[rule-332]]
+=== 3-3-2 Rule
+
+[cols="2a,3a", frame=ends, grid=rows, options="header"]
+|===
+| Illustration | Screen (patient's own finger-breadths)
+
+|
+
+|
+[cols="1,3,3", options="header", grid=rows, frame=none]
+!===
+! Fingers ! Measurement ! Concern if shorter
+
+! *3* ! Mouth opening (inter-incisor distance) ! Limited blade insertion and glottic view
+! *3* ! Mentum to hyoid (mandibular space) ! Harder to displace tongue, poorer view
+! *2* ! Hyoid to thyroid notch ! High, anterior larynx is harder to expose
+!===
+
+Any measurement below threshold predicts a potentially difficult airway.
+|===
+
+'''
+
+_Source: American College of Chest Physicians Airway Management Program Curriculum, 2013._
+
+_ICU bundle: Jaber S, Jung B, Corne P, et al. An intervention to decrease complications related to endotracheal intubation in the intensive care unit: a prospective, multiple-center study. Intensive Care Med. 2010;36:248-255._
 
 == References
 . link:https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/atls-11/[American College of Surgeons, Advanced Trauma Life Support (ATLS).]
@@ -134,3 +438,5 @@ ARDS, acute respiratory distress syndrome; ASA, American Society of Anesthesiolo
 . link:https://reference.medscape.com/drug/ketalar-ketamine-343099#0[Medscape Drugs Database, Ketamine Doses.]
 . link:https://reference.medscape.com/drug/atracurium-343103?_gl=1*1gcvker*_gcl_au*MTY3MDY3OTY2OC4xNzg5NjA5MzQ0[Medscape Drugs Database, Atracurium Doses.]
 . link:https://reference.medscape.com/drug/anectine-quelicin-succinylcholine-343102?_gl=1*dnrwmp*_gcl_au*MTY3MDY3OTY2OC4xNzg5NjA5MzQ0[Medscape Drugs Database, Succinylcholine Doses.]
+. link:https://pa-core.lwwhealthlibrary.com/book.aspx?bookid=2486&sectionid=0[Whalen, K., Feild, C., & Radhakrishnan, R. (2019). Lippincott® illustrated reviews: pharmacology, 7e. Lippincott Williams & Wilkins, a Wolters Kluwer business.]
+. link:https://shop.elsevier.com/books/critical-care-medicine/parrillo/978-0-323-44676-1[Critical Care Medicine Principles of Diagnosis and Management in the Adult]
